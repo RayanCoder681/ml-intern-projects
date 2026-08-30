@@ -2,3 +2,7 @@ Data Set For Task/
 *.pdf
 docs/
 review.md
+.venv/
+.idea/
+review.md
+Machine Learning Task List.pdf
