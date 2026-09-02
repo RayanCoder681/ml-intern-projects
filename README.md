@@ -6,24 +6,24 @@ Dépôt : [github.com/RayanCoder681/ml-intern-projects](https://github.com/Rayan
 
 ## Progression (audit actuel)
 
-| Niveau | Tâche | Objectif officiel | Statut | Notebook |
-|---|---|---|---|---|
-| 1 | Prétraitement | NaN, encodage, scaling, split | Partiel | [level1/task1](level1/task1/preprocess_iris.ipynb) |
-| 1 | Régression linéaire | Coefficients, R², MSE | Partiel | [level1/task2](level1/task2/linear_regression.ipynb) |
-| 1 | KNN | Metrics + comparer K | Partiel | [level1/task3](level1/task3/knn_classifier.ipynb) |
-| 2 | Logistique | Odds, precision/recall, ROC | Quasi | [level2/task1](level2/task1/logistic_regression.ipynb) |
-| 2 | Arbres | Visualiser, élaguer, F1 | Quasi | [level2/task2](level2/task2/decision_tree_classifier.ipynb) |
-| 2 | K-Means | Coude, scatter, interprétation | Partiel | [level2/task3](level2/task3/k_means_clustering.ipynb) |
-| 3 | Random Forest | Tuning, CV, importances | Quasi | [level3/task1](level3/task1/random_forest_classifier.ipynb) |
-| 3 | SVM | Linéaire vs RBF, frontière, AUC | Partiel | [level3/task2](level3/task2/svm.ipynb) |
-| 3 | Réseau de neurones | Couches, loss train/val | Atteint | [level3/task3](level3/task3/neural_network.ipynb) |
+| Niveau | Tâche | Objectif officiel | Notebook |
+|---|---|---|---|
+| 1 | Prétraitement | NaN, encodage, scaling, split  | [level1/task1](level1/task1/preprocess_iris.ipynb) |
+| 1 | Régression linéaire | Coefficients, R², MSE  | [level1/task2](level1/task2/linear_regression.ipynb) |
+| 1 | KNN | Metrics + comparer K  | [level1/task3](level1/task3/knn_classifier.ipynb) |
+| 2 | Logistique | Odds, precision/recall, ROC  | [level2/task1](level2/task1/logistic_regression.ipynb) |
+| 2 | Arbres | Visualiser, élaguer, F1 | [level2/task2](level2/task2/decision_tree_classifier.ipynb) |
+| 2 | K-Means | Coude, scatter, interprétation | [level2/task3](level2/task3/k_means_clustering.ipynb) |
+| 3 | Random Forest | Tuning, CV, importances  | [level3/task1](level3/task1/random_forest_classifier.ipynb) |
+| 3 | SVM | Linéaire vs RBF, frontière, AUC  | [level3/task2](level3/task2/svm.ipynb) |
+| 3 | Réseau de neurones | Couches, loss train/val  | [level3/task3](level3/task3/neural_network.ipynb) |
 
-Le détail (quoi coller dans chaque notebook) : **[docs/objectifs-et-ecarts.md](docs/objectifs-et-ecarts.md)**.
+
 
 ## Documentation
 
-- [docs/objectifs-et-ecarts.md](docs/objectifs-et-ecarts.md) — objectifs vs code, améliorations, extraits
-- [docs/apprentissage-et-deploiement.md](docs/apprentissage-et-deploiement.md) — notions + production (si présent)
+- <a href = "https://scikit-learn.org">Sklearn Documentation </a>
+- Ai tools for explanation
 
 ## Prétraitement
 
